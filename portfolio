@@ -1,0 +1,26 @@
+# Stock Portfolio Tracker
+
+# Hardcoded stock prices
+stocks = {
+    "AAPL": 180,
+    "TSLA": 250,
+    "GOOG": 150,
+    "AMZN": 200
+}
+
+total_investment = 0
+
+print("Available Stocks:")
+for stock in stocks:
+    print(stock, ":", stocks[stock])
+
+# User input
+stock_name = input("\nEnter stock name: ").upper()
+quantity = int(input("Enter quantity: "))
+
+# Check stock exists
+if stock_name in stocks:
+    total_investment = stocks[stock_name] * quantity
+    print("\nTotal Investment Value =", total_investment)
+else:
+    print("Stock not found!")
